@@ -1,0 +1,37 @@
+STUDENT MARKS REPORT
+
+{'Name': 'Ramya', 'Total': 480, 'Percentage': 96.0, 'Grade': 'A', 'Issues': '', 'Rank': 1}
+{'Name': 'Nithya', 'Total': 475, 'Percentage': 95.0, 'Grade': 'A', 'Issues': '', 'Rank': 2}
+{'Name': 'Priya', 'Total': 469, 'Percentage': 93.8, 'Grade': 'A', 'Issues': '', 'Rank': 3}
+{'Name': 'Harini', 'Total': 468, 'Percentage': 93.6, 'Grade': 'A', 'Issues': '', 'Rank': 4}
+{'Name': 'Ishwarya', 'Total': 466, 'Percentage': 93.2, 'Grade': 'A', 'Issues': '', 'Rank': 5}
+{'Name': 'Aarthi', 'Total': 457, 'Percentage': 91.4, 'Grade': 'A', 'Issues': '', 'Rank': 6}
+{'Name': 'Swetha', 'Total': 456, 'Percentage': 91.2, 'Grade': 'A', 'Issues': '', 'Rank': 7}
+{'Name': 'Anitha', 'Total': 454, 'Percentage': 90.8, 'Grade': 'A', 'Issues': '', 'Rank': 8}
+{'Name': 'Pavithra', 'Total': 449, 'Percentage': 89.8, 'Grade': 'B', 'Issues': '', 'Rank': 9}
+{'Name': 'Meena', 'Total': 444, 'Percentage': 88.8, 'Grade': 'B', 'Issues': '', 'Rank': 10}
+{'Name': 'Lakshmi', 'Total': 443, 'Percentage': 88.6, 'Grade': 'B', 'Issues': '', 'Rank': 11}
+{'Name': 'Divya', 'Total': 442, 'Percentage': 88.4, 'Grade': 'B', 'Issues': '', 'Rank': 12}
+{'Name': 'Keerthana', 'Total': 440, 'Percentage': 88.0, 'Grade': 'B', 'Issues': '', 'Rank': 13}
+{'Name': 'Kavya', 'Total': 429, 'Percentage': 85.8, 'Grade': 'B', 'Issues': '', 'Rank': 14}
+{'Name': 'Monisha', 'Total': 428, 'Percentage': 85.6, 'Grade': 'B', 'Issues': '', 'Rank': 15}
+{'Name': 'Arun', 'Total': 423, 'Percentage': 84.6, 'Grade': 'B', 'Issues': '', 'Rank': 16}
+{'Name': 'Naveen', 'Total': 411, 'Percentage': 82.2, 'Grade': 'B', 'Issues': '', 'Rank': 17}
+{'Name': 'Surya', 'Total': 403, 'Percentage': 80.6, 'Grade': 'B', 'Issues': '', 'Rank': 18}
+{'Name': 'Ravi', 'Total': 390, 'Percentage': 78.0, 'Grade': 'C', 'Issues': '', 'Rank': 19}
+{'Name': 'Prakash', 'Total': 390, 'Percentage': 78.0, 'Grade': 'C', 'Issues': '', 'Rank': 20}
+{'Name': 'Dinesh', 'Total': 380, 'Percentage': 76.0, 'Grade': 'C', 'Issues': '', 'Rank': 21}
+{'Name': 'Sathya', 'Total': 370, 'Percentage': 74.0, 'Grade': 'C', 'Issues': '', 'Rank': 22}
+{'Name': 'Suresh', 'Total': 365, 'Percentage': 73.0, 'Grade': 'C', 'Issues': '', 'Rank': 23}
+{'Name': 'Ajith', 'Total': 356, 'Percentage': 71.2, 'Grade': 'C', 'Issues': '', 'Rank': 24}
+{'Name': 'Vijay', 'Total': 352, 'Percentage': 70.4, 'Grade': 'C', 'Issues': '', 'Rank': 25}
+{'Name': 'Janani', 'Total': 350, 'Percentage': 70.0, 'Grade': 'C', 'Issues': 'Tamil: Invalid or missing', 'Rank': 26}
+{'Name': 'Karthik', 'Total': 345, 'Percentage': 69.0, 'Grade': 'D', 'Issues': '', 'Rank': 27}
+{'Name': 'Kumar', 'Total': 335, 'Percentage': 67.0, 'Grade': 'D', 'Issues': '', 'Rank': 28}
+{'Name': 'Manoj', 'Total': 330, 'Percentage': 66.0, 'Grade': 'D', 'Issues': '', 'Rank': 29}
+{'Name': 'Madhan', 'Total': 325, 'Percentage': 65.0, 'Grade': 'D', 'Issues': '', 'Rank': 30}
+{'Name': 'Vimal', 'Total': 315, 'Percentage': 63.0, 'Grade': 'D', 'Issues': 'Tamil: Invalid or missing', 'Rank': 31}
+{'Name': 'Gokul', 'Total': 309, 'Percentage': 61.8, 'Grade': 'D', 'Issues': '', 'Rank': 32}
+{'Name': 'Bala', 'Total': 298, 'Percentage': 59.6, 'Grade': 'F', 'Issues': '', 'Rank': 33}
+{'Name': 'Deepak', 'Total': 275, 'Percentage': 55.0, 'Grade': 'F', 'Issues': 'Science: Invalid or missing', 'Rank': 34}
+{'Name': 'Mohan', 'Total': 245, 'Percentage': 49.0, 'Grade': 'F', 'Issues': 'Maths: Invalid or missing', 'Rank': 35}
